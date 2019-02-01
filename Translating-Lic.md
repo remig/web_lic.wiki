@@ -20,4 +20,4 @@ If you don't have Lic running locally, don't worry; I can verify that your new l
 
 From there, if you're familiar with GitHub you can send me a pull request with your new language. Or, simply [email me](mailto:remigagne@gmail.com) your new language.json file, and I'll add it to Lic right away.
 
-And thank you so much for helping make Lic better!
+And thank you so much for helping to improve Lic!
